@@ -92,6 +92,10 @@
     "Name": "Clife Key 2 NFC"
   },
   {
+    "AAGuid": "a63ac290-c20f-4048-8e84-f1565222be28",
+    "Name": "Codebook Password Manager FIDO2 passkey authenticator. https://www.zetetic.net/codebook/ User verification is performed by Codebook; P-256/ES256 WebAuthn operations."
+  },
+  {
     "AAGuid": "be727034-574a-f799-5c76-0929e0430973",
     "Name": "Crayonic KeyVault K1 (USB-NFC-BLE FIDO2 Authenticator)"
   },
@@ -114,6 +118,10 @@
   {
     "AAGuid": "6dae43be-af9c-417b-8b9f-1b611168ec60",
     "Name": "Dapple Authenticator from Dapple Security Inc."
+  },
+  {
+    "AAGuid": "531126d6-e717-415c-9320-3d9aa6981239",
+    "Name": "Dashlane Password Manager"
   },
   {
     "AAGuid": "e41b42a3-60ac-4afb-8757-a98f2d7f6c9f",
@@ -264,11 +272,11 @@
     "Name": "Feitian BioPass FIDO2 Plus (Enterprise Profile)"
   },
   {
-    "AAGuid": "42df17de-06ba-4177-a2bb-6701be1380d6",
+    "AAGuid": "b6ede29c-3772-412c-8a78-539c1f4c62d2",
     "Name": "Feitian BioPass FIDO2 Plus Authenticator"
   },
   {
-    "AAGuid": "b6ede29c-3772-412c-8a78-539c1f4c62d2",
+    "AAGuid": "42df17de-06ba-4177-a2bb-6701be1380d6",
     "Name": "Feitian BioPass FIDO2 Plus Authenticator"
   },
   {
@@ -356,11 +364,11 @@
     "Name": "GoTrust Cyber Key"
   },
   {
-    "AAGuid": "6169eb16-f87a-42d8-978d-e1ac0c3f319f",
+    "AAGuid": "9f0d8150-baa5-4c00-9299-ad62c8bb4e87",
     "Name": "GoTrust Idem Card"
   },
   {
-    "AAGuid": "9f0d8150-baa5-4c00-9299-ad62c8bb4e87",
+    "AAGuid": "6169eb16-f87a-42d8-978d-e1ac0c3f319f",
     "Name": "GoTrust Idem Card"
   },
   {
@@ -420,11 +428,11 @@
     "Name": "HID Crescendo Key V2"
   },
   {
-    "AAGuid": "7991798a-a7f3-487f-98c0-3faf7a458a04",
+    "AAGuid": "87c13177-85d6-40ac-8c61-fe7ab3de9dfb",
     "Name": "HID Crescendo Key V3"
   },
   {
-    "AAGuid": "87c13177-85d6-40ac-8c61-fe7ab3de9dfb",
+    "AAGuid": "7991798a-a7f3-487f-98c0-3faf7a458a04",
     "Name": "HID Crescendo Key V3"
   },
   {
@@ -482,6 +490,10 @@
   {
     "AAGuid": "5e264d9d-28ef-4d34-95b4-5941e7a4faa8",
     "Name": "Ideem ZSM FIDO2 Authenticator"
+  },
+  {
+    "AAGuid": "e50e32f3-02ec-4afb-bdac-7205d12629df",
+    "Name": "IDEMIA FIDO Card"
   },
   {
     "AAGuid": "8d1b1fcb-3c76-49a9-9129-5515b346aa02",
@@ -552,11 +564,11 @@
     "Name": "KeyVault Secp256R1 FIDO2 CTAP2 Authenticator"
   },
   {
-    "AAGuid": "4b3f8944-d4f2-4d21-bb19-764a986ec160",
+    "AAGuid": "ec31b4cc-2acc-4b8e-9c01-bade00ccbe26",
     "Name": "KeyXentic FIDO2 Secp256R1 FIDO2 CTAP2 Authenticator"
   },
   {
-    "AAGuid": "ec31b4cc-2acc-4b8e-9c01-bade00ccbe26",
+    "AAGuid": "4b3f8944-d4f2-4d21-bb19-764a986ec160",
     "Name": "KeyXentic FIDO2 Secp256R1 FIDO2 CTAP2 Authenticator"
   },
   {
@@ -664,11 +676,11 @@
     "Name": "OneSpan DIGIPASS FX2-A"
   },
   {
-    "AAGuid": "30b5035e-d297-4ff7-020b-addc96ba6a98",
+    "AAGuid": "30b5035e-d297-4ff7-b00b-addc96ba6a98",
     "Name": "OneSpan DIGIPASS FX7"
   },
   {
-    "AAGuid": "30b5035e-d297-4ff7-b00b-addc96ba6a98",
+    "AAGuid": "30b5035e-d297-4ff7-020b-addc96ba6a98",
     "Name": "OneSpan DIGIPASS FX7"
   },
   {
@@ -704,11 +716,11 @@
     "Name": "Pone Biometrics OFFPAD Authenticator"
   },
   {
-    "AAGuid": "88bbd2f0-342a-42e7-9729-dd158be5407a",
+    "AAGuid": "53334693-4b3f-4198-8857-53772de2ab65",
     "Name": "Precision InnaIT Key FIDO 2 Level 2 certified"
   },
   {
-    "AAGuid": "53334693-4b3f-4198-8857-53772de2ab65",
+    "AAGuid": "88bbd2f0-342a-42e7-9729-dd158be5407a",
     "Name": "Precision InnaIT Key FIDO 2 Level 2 certified"
   },
   {
@@ -716,11 +728,11 @@
     "Name": "Precision InnaIT Key FIDO 2 Level 2 certified"
   },
   {
-    "AAGuid": "6832d205-75f2-44c7-a864-e868c796d06e",
+    "AAGuid": "522a3f91-5f5d-480d-be37-6cecfad5a27b",
     "Name": "Precision InnaIT Key FIDO 2 Level 2 certified"
   },
   {
-    "AAGuid": "522a3f91-5f5d-480d-be37-6cecfad5a27b",
+    "AAGuid": "6832d205-75f2-44c7-a864-e868c796d06e",
     "Name": "Precision InnaIT Key FIDO 2 Level 2 certified"
   },
   {
@@ -792,11 +804,11 @@
     "Name": "Securitag Assembly Group FIDO Authenticator NFC"
   },
   {
-    "AAGuid": "f8a011f3-8c0a-4d15-8006-17111f9edc7d",
+    "AAGuid": "b92c3f9a-c014-4056-887f-140a2501163b",
     "Name": "Security Key by Yubico"
   },
   {
-    "AAGuid": "b92c3f9a-c014-4056-887f-140a2501163b",
+    "AAGuid": "f8a011f3-8c0a-4d15-8006-17111f9edc7d",
     "Name": "Security Key by Yubico"
   },
   {
@@ -808,7 +820,7 @@
     "Name": "Security Key by Yubico with NFC"
   },
   {
-    "AAGuid": "b7d3f68e-88a6-471e-9ecf-2df26d041ede",
+    "AAGuid": "a4e9fc6d-4cbe-4758-b8ba-37598bb5bbaa",
     "Name": "Security Key NFC by Yubico"
   },
   {
@@ -816,8 +828,12 @@
     "Name": "Security Key NFC by Yubico"
   },
   {
-    "AAGuid": "a4e9fc6d-4cbe-4758-b8ba-37598bb5bbaa",
+    "AAGuid": "b7d3f68e-88a6-471e-9ecf-2df26d041ede",
     "Name": "Security Key NFC by Yubico"
+  },
+  {
+    "AAGuid": "47ab2fb4-66ac-4184-9ae1-86be814012d5",
+    "Name": "Security Key NFC by Yubico - Enterprise Edition"
   },
   {
     "AAGuid": "0bb43545-fd2c-4185-87dd-feb0b2916ace",
@@ -825,10 +841,6 @@
   },
   {
     "AAGuid": "ed042a3a-4b22-4455-bb69-a267b652ae7e",
-    "Name": "Security Key NFC by Yubico - Enterprise Edition"
-  },
-  {
-    "AAGuid": "47ab2fb4-66ac-4184-9ae1-86be814012d5",
     "Name": "Security Key NFC by Yubico - Enterprise Edition"
   },
   {
@@ -992,11 +1004,11 @@
     "Name": "TruU FIDO2 Authenticator"
   },
   {
-    "AAGuid": "95e4d58c-056e-4a65-866d-f5a69659e880",
+    "AAGuid": "ba86dc56-635f-4141-aef6-00227b1b9af6",
     "Name": "TruU Windows Authenticator"
   },
   {
-    "AAGuid": "ba86dc56-635f-4141-aef6-00227b1b9af6",
+    "AAGuid": "95e4d58c-056e-4a65-866d-f5a69659e880",
     "Name": "TruU Windows Authenticator"
   },
   {
@@ -1120,11 +1132,11 @@
     "Name": "YubiKey 5 CCN Series with NFC (Enterprise Profile)"
   },
   {
-    "AAGuid": "73bb0cd4-e502-49b8-9c6f-b59445bf720b",
+    "AAGuid": "57f7de54-c807-4eab-b1c6-1c9be7984e92",
     "Name": "YubiKey 5 FIPS Series"
   },
   {
-    "AAGuid": "57f7de54-c807-4eab-b1c6-1c9be7984e92",
+    "AAGuid": "73bb0cd4-e502-49b8-9c6f-b59445bf720b",
     "Name": "YubiKey 5 FIPS Series"
   },
   {
@@ -1136,11 +1148,11 @@
     "Name": "YubiKey 5 FIPS Series (RC Preview)"
   },
   {
-    "AAGuid": "7b96457d-e3cd-432b-9ceb-c9fdd7ef7432",
+    "AAGuid": "85203421-48f9-4355-9bc8-8a53846e5083",
     "Name": "YubiKey 5 FIPS Series with Lightning"
   },
   {
-    "AAGuid": "85203421-48f9-4355-9bc8-8a53846e5083",
+    "AAGuid": "7b96457d-e3cd-432b-9ceb-c9fdd7ef7432",
     "Name": "YubiKey 5 FIPS Series with Lightning"
   },
   {
@@ -1196,7 +1208,7 @@
     "Name": "YubiKey 5 Series (Consumer Profile)"
   },
   {
-    "AAGuid": "4599062e-6926-4fe7-9566-9e8fb1aedaa0",
+    "AAGuid": "20ac7a17-c814-4833-93fe-539f0d5e3389",
     "Name": "YubiKey 5 Series (Enterprise Profile)"
   },
   {
@@ -1204,12 +1216,8 @@
     "Name": "YubiKey 5 Series (Enterprise Profile)"
   },
   {
-    "AAGuid": "20ac7a17-c814-4833-93fe-539f0d5e3389",
+    "AAGuid": "4599062e-6926-4fe7-9566-9e8fb1aedaa0",
     "Name": "YubiKey 5 Series (Enterprise Profile)"
-  },
-  {
-    "AAGuid": "c5ef55ff-ad9a-4b9f-b580-adebafe026d0",
-    "Name": "YubiKey 5 Series with Lightning"
   },
   {
     "AAGuid": "24673149-6c86-42e7-98d9-433fb5b73296",
@@ -1217,6 +1225,10 @@
   },
   {
     "AAGuid": "a02167b9-ae71-4ac7-9a07-06432ebb6f1c",
+    "Name": "YubiKey 5 Series with Lightning"
+  },
+  {
+    "AAGuid": "c5ef55ff-ad9a-4b9f-b580-adebafe026d0",
     "Name": "YubiKey 5 Series with Lightning"
   },
   {
@@ -1228,11 +1240,11 @@
     "Name": "YubiKey 5 Series with Lightning (Enterprise Profile)"
   },
   {
-    "AAGuid": "3b24bf49-1d45-4484-a917-13175df0867b",
+    "AAGuid": "b90e7dc1-316e-4fee-a25a-56a666a670fe",
     "Name": "YubiKey 5 Series with Lightning (Enterprise Profile)"
   },
   {
-    "AAGuid": "b90e7dc1-316e-4fee-a25a-56a666a670fe",
+    "AAGuid": "3b24bf49-1d45-4484-a917-13175df0867b",
     "Name": "YubiKey 5 Series with Lightning (Enterprise Profile)"
   },
   {
@@ -1244,11 +1256,11 @@
     "Name": "YubiKey 5 Series with NFC"
   },
   {
-    "AAGuid": "a25342c0-3cdc-4414-8e46-f4807fca511c",
+    "AAGuid": "2fc0579f-8113-47ea-b116-bb5a8db9202a",
     "Name": "YubiKey 5 Series with NFC"
   },
   {
-    "AAGuid": "2fc0579f-8113-47ea-b116-bb5a8db9202a",
+    "AAGuid": "a25342c0-3cdc-4414-8e46-f4807fca511c",
     "Name": "YubiKey 5 Series with NFC"
   },
   {
@@ -1272,15 +1284,15 @@
     "Name": "YubiKey 5 Series with NFC (Consumer Profile) KVZR57-2"
   },
   {
+    "AAGuid": "41e39911-c669-4811-b860-c6ad0b411b96",
+    "Name": "YubiKey 5 Series with NFC (Enterprise Profile)"
+  },
+  {
     "AAGuid": "1ac71f64-468d-4fe0-bef1-0e5f2f551f18",
     "Name": "YubiKey 5 Series with NFC (Enterprise Profile)"
   },
   {
     "AAGuid": "6ab56fad-881f-4a43-acb2-0be065924522",
-    "Name": "YubiKey 5 Series with NFC (Enterprise Profile)"
-  },
-  {
-    "AAGuid": "41e39911-c669-4811-b860-c6ad0b411b96",
     "Name": "YubiKey 5 Series with NFC (Enterprise Profile)"
   },
   {
@@ -1320,16 +1332,20 @@
     "Name": "YubiKey Bio Multi-protocol Edition (Enterprise Profile)"
   },
   {
-    "AAGuid": "dd86a2da-86a0-4cbe-b462-4bd31f57bc6f",
+    "AAGuid": "7409272d-1ff9-4e10-9fc9-ac0019c124fd",
     "Name": "YubiKey Bio Series - FIDO Edition"
   },
   {
-    "AAGuid": "7409272d-1ff9-4e10-9fc9-ac0019c124fd",
+    "AAGuid": "dd86a2da-86a0-4cbe-b462-4bd31f57bc6f",
     "Name": "YubiKey Bio Series - FIDO Edition"
   },
   {
     "AAGuid": "d8522d9f-575b-4866-88a9-ba99fa02f35b",
     "Name": "YubiKey Bio Series - FIDO Edition"
+  },
+  {
+    "AAGuid": "83c47309-aabb-4108-8470-8be838b573cb",
+    "Name": "YubiKey Bio Series - FIDO Edition (Enterprise Profile)"
   },
   {
     "AAGuid": "ad08c78a-4e41-49b9-86a2-ac15b06899e2",
@@ -1340,14 +1356,6 @@
     "Name": "YubiKey Bio Series - FIDO Edition (Enterprise Profile)"
   },
   {
-    "AAGuid": "83c47309-aabb-4108-8470-8be838b573cb",
-    "Name": "YubiKey Bio Series - FIDO Edition (Enterprise Profile)"
-  },
-  {
-    "AAGuid": "7d1351a6-e097-4852-b8bf-c9ac5c9ce4a3",
-    "Name": "YubiKey Bio Series - Multi-protocol Edition"
-  },
-  {
     "AAGuid": "90636e1f-ef82-43bf-bdcf-5255f139d12f",
     "Name": "YubiKey Bio Series - Multi-protocol Edition"
   },
@@ -1356,11 +1364,15 @@
     "Name": "YubiKey Bio Series - Multi-protocol Edition"
   },
   {
-    "AAGuid": "97e6a830-c952-4740-95fc-7c78dc97ce47",
-    "Name": "YubiKey Bio Series - Multi-protocol Edition (Enterprise Profile)"
+    "AAGuid": "7d1351a6-e097-4852-b8bf-c9ac5c9ce4a3",
+    "Name": "YubiKey Bio Series - Multi-protocol Edition"
   },
   {
     "AAGuid": "6ec5cff2-a0f9-4169-945b-f33b563f7b99",
+    "Name": "YubiKey Bio Series - Multi-protocol Edition (Enterprise Profile)"
+  },
+  {
+    "AAGuid": "97e6a830-c952-4740-95fc-7c78dc97ce47",
     "Name": "YubiKey Bio Series - Multi-protocol Edition (Enterprise Profile)"
   },
   {
